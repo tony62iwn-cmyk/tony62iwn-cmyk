@@ -20,6 +20,7 @@ I make simple scripts for beginners. Check first, flash later. Know risk before 
 
 ## Safety
 
+- [DSU Patch Fixer](https://github.com/tony62iwn-cmyk/dsu-patch-fixer) — fix old GSI patch date for DSU
 - [Module Checker](https://github.com/tony62iwn-cmyk/module-checker) — check Magisk/KernelSU module before flashing
 
 ## Tested devices
