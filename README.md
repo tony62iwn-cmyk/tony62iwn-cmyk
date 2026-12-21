@@ -20,6 +20,7 @@ I make simple scripts for beginners. Check first, flash later. Know risk before 
 
 ## Safety
 
+- [Safe Debloat](https://github.com/tony62iwn-cmyk/safe-debloat) — reversible Tecno debloat
 - [Module Checker](https://github.com/tony62iwn-cmyk/module-checker) — check Magisk/KernelSU module before flashing
 
 ## Tested devices
