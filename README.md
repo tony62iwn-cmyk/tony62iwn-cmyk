@@ -26,3 +26,16 @@ I make simple scripts for beginners. Check first, flash later. Know risk before 
 ## Tested devices
 
 Tecno Pova 6 Pro, Redmi 12 5G, Redmi 13 5G, Poco M5, Samsung Galaxy A34 5G, and many more.
+
+## More tools
+
+- [Backup Partitions](https://github.com/tony62iwn-cmyk/backup-partitions)
+- [Root Guide KernelSU](https://github.com/tony62iwn-cmyk/root-guide-kernelsu)
+- [VoLTE GSI Guide](https://github.com/tony62iwn-cmyk/volte-gsi-guide)
+- [Battery Health Checker](https://github.com/tony62iwn-cmyk/battery-health-checker)
+- [ADB Wireless Helper](https://github.com/tony62iwn-cmyk/adb-wireless-helper)
+- [APK Backup Restore](https://github.com/tony62iwn-cmyk/apk-backup-restore)
+- [Fastboot Command Helper](https://github.com/tony62iwn-cmyk/fastboot-command-helper)
+- [Recovery Flash Guide](https://github.com/tony62iwn-cmyk/recovery-flash-guide)
+- [OTA Update Safety Guide](https://github.com/tony62iwn-cmyk/ota-update-safety-guide)
+- [Phone Cleanup Script](https://github.com/tony62iwn-cmyk/phone-cleanup-script)
